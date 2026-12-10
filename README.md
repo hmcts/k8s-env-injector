@@ -1,6 +1,6 @@
 # Kubernetes Mutating Admission Webhook for environment injection
 
-This repo hosts a [MutatingAdmissionWebhook](https://kubernetes.io/docs/admin/admission-controllers/#mutatingadmissionwebhook-beta-in-19) that injects environment variables, dns options and node affinity into pod containers prior to persistence of the object.
+This repo hosts a [MutatingAdmissionWebhook](https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/) that injects environment variables, dns options and node affinity into pod containers prior to persistence of the object.
 Node affinity is currently limited to RequiredDuringSchedulingIgnoredDuringExecution selector terms.
 
 The image can be used along with several Kubernetes resources to update specific settings on your pods based on a label applied to the namespace of the pod i.e. 
